@@ -1,0 +1,4 @@
+Install git
+
+install msygw
+
