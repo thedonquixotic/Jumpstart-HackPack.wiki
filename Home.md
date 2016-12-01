@@ -3,3 +3,18 @@ Welcome to the Jumpstart-HackPack wiki!
 The purpose of this wiki is to provide an easy, self contained, distributable, decentralized resource documentation repo for anyone to use or contribute to as they see fit. 
 
 In addition to providing an ongoing and growing resource for people, it's purpose is also to provide a comprehensive tool and team process for people to clone in at the start of a hackathon or game jam. Think of it as a kind of dev-ops cheat sheet, though for devs and designers!
+
+
+* Design Operations  
+  * Toolchain  
+  * Git/Command Line
+    * How to install Git
+    * How to use Git
+  * Creative Cloud  
+    * Useful plugins  
+      * Free  
+      * Paid  
+  * Google Docs  
+  * Trello  
+  * Slack  
+ * Physical tools checklist  
