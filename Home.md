@@ -40,7 +40,7 @@ In addition to providing an ongoing and growing resource for people, it's purpos
     * Libraries
     * Places to steal code
 
- * Physical tools checklist
+* Physical tools checklist
    * Food
 
 
