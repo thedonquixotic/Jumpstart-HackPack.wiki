@@ -78,3 +78,8 @@ In addition to providing an ongoing and growing resource for people, it's purpos
  * Physical tools checklist
    * Food
   
+
+
+https://xebialabs.com/periodic-table-of-devops-tools/
+https://xebialabs.com/periodic-table-of-devops-tools/
+https://xebialabs.com/periodic-table-of-devops-tools/
