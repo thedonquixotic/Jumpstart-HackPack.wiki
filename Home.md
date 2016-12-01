@@ -13,15 +13,19 @@ In addition to providing an ongoing and growing resource for people, it's purpos
     * Useful plugins  
       * Free  
       * Paid  
-  * Google Docs  
-  * Trello  
+  * Google Docs
+    * Best Practices  
+  * Trello 
+    * Best Practices 
   * Slack
+    * Best Practices
+    * slack bots and integrations 
   * Blender
+    * plugins
   * Unity
   * IDEs/Text Editors
     * Plugins
     * Frameworks
     * Libraries
     * Places to steal code
-
  * Physical tools checklist  
