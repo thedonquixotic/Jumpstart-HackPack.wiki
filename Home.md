@@ -6,23 +6,22 @@ In addition to providing an ongoing and growing resource for people, it's purpos
 
 
 * Design Operations  
-  * Toolchain  
-    * Git/Command Line
-      * How to install Git
-      * How to use Git
-    * Creative Cloud  
-      * Useful plugins  
-        * Free  
-        * Paid  
-    * Google Docs  
-    * Trello  
-    * Slack
-    * Blender
-    * Unity
-    * IDEs/Text Editors
-      * Plugins
-      * Frameworks
-      * Libraries
-      * Places to steal code
+  * Git/Command Line
+    * How to install Git
+    * How to use Git
+  * Creative Cloud  
+    * Useful plugins  
+      * Free  
+      * Paid  
+  * Google Docs  
+  * Trello  
+  * Slack
+  * Blender
+  * Unity
+  * IDEs/Text Editors
+    * Plugins
+    * Frameworks
+    * Libraries
+    * Places to steal code
 
  * Physical tools checklist  
