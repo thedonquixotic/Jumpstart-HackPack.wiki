@@ -44,40 +44,11 @@ In addition to providing an ongoing and growing resource for people, it's purpos
    * Food
 
 
--------- Old version below. Version 2.0 above
-* Design Operations  
-  * Git/Command Line
-    * How to install Git
-    * How to use Git
-  * Creative Cloud  
-    * Useful plugins  
-      * Free  
-      * Paid  
-  * Google Docs
-    * Best Practices  
-  * Trello 
-    * Best Practices 
-  * Slack
-    * Best Practices
-    * slack bots and integrations 
-  * Blender
-    * plugins
-  * Unity
-  * IDEs/Text Editors
-    * Plugins
-    * Frameworks
-    * Libraries
-    * Places to steal code
-  * Human Process
-    * UX Research
-    * Branding
-    * Presentation
-    * Project Management
-      * Defining Scope
+Design = visual design + content
 
- * Physical tools checklist
-   * Food
-  
+Strategy = research + presentation + scope + team integration
+
+Development = implementation + deployment
 
 
 https://xebialabs.com/periodic-table-of-devops-tools/
