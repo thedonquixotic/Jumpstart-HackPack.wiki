@@ -6,7 +6,7 @@ In addition to providing an ongoing and growing resource for people, it's purpos
 
 * Team wide process
   * Git/Command Line
-      * How to install Git
+      * [[How to install Git]]
       * How to use Git
   * Google Docs
       * Best Practices  
