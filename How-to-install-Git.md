@@ -1,0 +1,14 @@
+
+#Install Git
+
+1. Go [[-here-]](https://desktop.github.com/) and download the github desktop installer
+
+![Git and Github](http://ajmers.github.io/gdi-git-intro/images/git-vs-github.png)
+*Github is not the same thing as git. Github is a website that provides a place for people to put their Git projects. Git is a process for merging and forking code in a decentralized way*
+
+2. Install the installer as you would any other program on your computer. You will not be using Github desktop itself, instead you will be using the [[-command line interface-]](https://www.google.com/search?hl=en&source=imghp&q=command+line+interface&btnG=Search+Images&gbv=2&oq=&tbm=isch) version on git because it is actually less finnicky and easier to use if you follow this guide. 
+
+![CLI](https://help.it.ox.ac.uk/sites/ithelp/files/images/hfs_help_dsmc-windows.png)
+*Command Line Interfaces are often shortened to CLI in technology documentation. 
+
+3. 
