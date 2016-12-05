@@ -21,3 +21,11 @@ Cygwin is a CLI (Command Line Interface) that allows you to use a unix-style dev
 ![install to root](http://www.mcclean-cooper.com/valentino/cygwin_install/Root_Directory.gif)<br>
 5. Next page you will select what folder to use to temporarily download the necessary files from the internet to install the program. These are just temporary files and not very important after the installation so you can just put them pretty much anywhere though putting it in your standard "Downloads" folder is probably best. <br>
 ![download temp files](http://www.mcclean-cooper.com/valentino/cygwin_install/Temp_dir.gif)<br>
+6. Select "Direct Connection" and click next. <br>
+![select Direction](http://www.mcclean-cooper.com/valentino/cygwin_install/Direct.gif)
+7. Select a download site and click next. 
+(Any site that you can connect to is fine. Some sites are more stable and/or faster than others. Try to pick one that works for you.) <br>
+![download site](http://www.mcclean-cooper.com/valentino/cygwin_install/Downloadsite.gif)
+8. On the next page it will ask you what packages you want to install. Packages are plugins that you can download through the CLI to extend it's abilities. For now, don't worry about those and just click NEXT. 
+9. Once the installation is complete, click Finish and continue with the Setup section. 
+DO NOT RESTART AT THIS TIME!
