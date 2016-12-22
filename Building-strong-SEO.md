@@ -1,0 +1,1 @@
+https://casual.pm/how-to/seo-for-startup
