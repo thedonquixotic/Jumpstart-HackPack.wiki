@@ -17,6 +17,7 @@ In addition to providing an ongoing and growing resource for people, it's purpos
     * slack bots and integrations
 * Strategy Process
   * Brainstorming/UX Research
+  * [[Kickstarter Basics]]
   * Project Management
     * Defining Scope
   * Pitching
