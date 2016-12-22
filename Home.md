@@ -20,6 +20,7 @@ In addition to providing an ongoing and growing resource for people, it's purpos
   * Project Management
     * Defining Scope
   * Pitching
+  * [[Getting free press and defining your messaging]]
   * [[Design Critique Process]]
   * Branding
   * [[Building Social Media Buzz]]
