@@ -40,7 +40,7 @@ In addition to providing an ongoing and growing resource for people, it's purpos
 
 * Developer Team Process
   * IDEs/Text Editors
-    * Plugins
+    * [[Plugins]]
     * Frameworks
     * Libraries
     * Places to steal code
