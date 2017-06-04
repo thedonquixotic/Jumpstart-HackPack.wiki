@@ -10,3 +10,4 @@ Project Champions Checklist:
 * Create github repo
   * Invite everyone to the github repo
   * Make sure that everyone has git installed on their machine.
+* 
