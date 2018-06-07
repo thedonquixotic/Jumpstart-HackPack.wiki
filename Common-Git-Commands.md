@@ -1,3 +1,24 @@
+Create a new local branch
+```bash
+git checkout -b {{name of new branch here}}
+```
+
+Push new local branch to remote
+```bash
+git push -u origin {{name of the branch here}}
+```
+
+Add all changes on local branch to commit
+```bash
+git add .
+```
+
+Make a commit with all added changes
+```bash
+git commit -m "put your commit message here"
+```
+
+
 ```bash
 git branch -D {Insert git branch name here}
 ```
